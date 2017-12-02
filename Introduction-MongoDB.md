@@ -4,7 +4,6 @@ This is an introduction into the document store; MongoDB. The main topic is desi
 - Indexes
 
 ## Scheme Design
----
 When it comes to scheme design, you will have a few things you can do when designing a [MongoDB](https://www.mongodb.com/). The following sections will contain examples from the MongoDB website.
 
 ### Relations
