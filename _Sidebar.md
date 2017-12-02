@@ -1,0 +1,2 @@
+- [Home](https://github.com/sebivenlo/MongoDB/wiki)
+- [Setup](https://github.com/sebivenlo/MongoDB/wiki/Setup)
