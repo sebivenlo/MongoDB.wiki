@@ -1,1 +1,1 @@
-Hello, and welcome to our Wiki page on MongoDB
+Hello, and welcome to our Wiki page on MongoDB. To start with the exercises go to the [Setup page](https://github.com/sebivenlo/MongoDB/wiki/Setup).
