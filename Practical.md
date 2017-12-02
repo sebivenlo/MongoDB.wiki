@@ -1,3 +1,4 @@
+# Setup
 Before we start a few things need to be setup. The most important one is creating a MongoDB container in docker. This can be done by using the docker commands or if you prefer a user interface; Kitematic.
 
 ## Using Kitematic
