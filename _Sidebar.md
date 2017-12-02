@@ -1,6 +1,6 @@
 - [Home](https://github.com/sebivenlo/MongoDB/wiki)
 - [Introduction MongoDB](https://github.com/sebivenlo/MongoDB/wiki/Introduction-MongoDB)
-- [Practical](https://github.com/sebivenlo/MongoDB/wiki/Assignment)
+- [Practical](https://github.com/sebivenlo/MongoDB/wiki/practical)
   + [Setup](#Setup)
   + [Assignment](#Assingment)
 - [Useful Links](https://github.com/sebivenlo/MongoDB/wiki/Useful-Links)
