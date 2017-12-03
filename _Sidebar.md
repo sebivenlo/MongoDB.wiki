@@ -1,6 +1,8 @@
 - [Home](home)
 - [Introduction MongoDB](introduction-MongoDB)
   + [Scheme Design](introduction-MongoDB#scheme-design)
+     - [Relations](introduction-MongoDB#relations)
+  + [Indexes](introduction-MongoDB#indexes)
 - [Practical](practical)
   + [Setup](practical#setup)
   + [Assignment](practical#assignment)
