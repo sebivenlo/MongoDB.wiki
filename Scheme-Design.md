@@ -1,8 +1,8 @@
 When it comes to scheme design, you will have a few things you can do when designing a [MongoDB](https://www.mongodb.com/). The following sections will contain examples from the MongoDB website.
 
-# Relations
+## Relations
 
-## One-to-One
+### One-to-One
 Consider that there are two collections, E.g. person and address. This would be the way to do it in a relational database. In MongoDB the user can embed data into other documents (see example 2).
 
 
@@ -36,7 +36,7 @@ Example 2:
 }
 ```
 
-## Embedded One-to-Many
+### Embedded One-to-Many
 For this relation the same applies as above. But the difference here is that a person can have multiple addresses. This translates into example 3 when the database is relational.
 
 Example 3:
@@ -84,7 +84,7 @@ This design can be optimized for MongoDB, this will improve the read and write s
               ]
  }
 ```
-## Referenced One-to-Many
+### Referenced One-to-Many
 There are two ways of portraying a one to many relationship in MongoDB. 
 
 1. Put everything into one collection
@@ -182,7 +182,7 @@ The best solution for this problem would be referencing the publisher in the boo
 }
 ```
 
-# Scheme Decisions
+## Scheme Decisions
 
 To make the best decision in designing a scheme in MongoDB, [William Zola, Lead Technical Support Engineer at MongoDB](https://www.mongodb.com/blog/post/6-rules-of-thumb-for-mongodb-schema-design-part-3) has a few rules of thumb.
 
