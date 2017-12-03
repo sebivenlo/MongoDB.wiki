@@ -42,7 +42,7 @@ Example 2:
 }
 ```
 
-#### One-to-Many
+#### Embedded One-to-Many
 For this relation the same applies as above. But the difference here is that a person can have multiple addresses. This translates into example 3 when the database is relational.
 
 Example 3:
@@ -90,7 +90,7 @@ This design can be optimized for MongoDB, this will improve the read and write s
               ]
  }
 ```
-#### One-to-Many
+#### Referenced One-to-Many
 There are two ways of portraying a one to many relationship in MongoDB. 
 
 1. Put everything into one collection
