@@ -188,7 +188,8 @@ The best solution for this problem would be referencing the publisher in the boo
 }
 ```
 
-#### Scheme Decisions
+### Scheme Decisions
+---
 To make the best decision in designing a scheme in MongoDB, [William Zola, Lead Technical Support Engineer at MongoDB](https://www.mongodb.com/blog/post/6-rules-of-thumb-for-mongodb-schema-design-part-3) has a few rules of thumb.
 
 1. Favor embedding unless there is a compelling reason not to
